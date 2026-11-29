@@ -1,6 +1,6 @@
 import React from 'react';
 import { QrCode, CheckCircle2, Download, Link2 } from 'lucide-react';
-import Qr from "../assets/qr-code.png"
+import Qr from "../assets/image.png"
 
 interface KeychainPreviewProps {
   onScanSuccess: () => void;
