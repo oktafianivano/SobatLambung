@@ -7,9 +7,9 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 # ===================== PENGATURAN JAM =====================
 # Format HH:MM (24 jam).
-BREAKFAST_TIME = "09:58"
-LUNCH_TIME = "10:00"
-DINNER_TIME = "10:02"
+BREAKFAST_TIME = "07:30"
+LUNCH_TIME = "12:00"
+DINNER_TIME = "18:30"
 
 # Timezone configuration.
 TIMEZONE = "Asia/Jakarta"
